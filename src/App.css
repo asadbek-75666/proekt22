@@ -1,38 +1,254 @@
-.App {
-  text-align: center;
+*
+{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
-
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+:root {
+	--accent: #4985ff;
+	--dark: #323232;
+	--grey: #999;
+	--light-grey: #e0e0e0;
 }
-
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
+:root {
+    --font-family: "Montserrat", sans-serif;
   }
+  .container
+{
+    max-width: 1120px;
+    width: 100%;
+    margin: 0 auto;
+}
+a
+{
+    text-decoration: none;
+}
+li
+{
+    list-style: none;
+}
+.header
+{
+    padding: 20px 0;
+}
+.header__ul
+{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+}
+.header__ul li a
+{
+    font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+color: #fff;
+} 
+.hero 
+{
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    padding: 319px 0 335px;
+}
+.hero h4 
+{font-family: var(--font-family);
+font-weight: 500;
+font-size: 16px;
+text-align: center;
+color: #fff;
+}
+.hero h1
+{ 
+    font-family: var(--font-family);
+    font-weight: 800;
+    font-size: 48px;
+    line-height: 134%;
+    text-align: center;
+    color: #fff;
+}
+.little
+{
+    margin-top: 110px;
+text-align: center;
+}
+.little h1
+{
+    padding-top: 30px;
+}
+.register
+{
+    background-color: #999;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.form
+{
+    width: 400px;
+    border-radius: 20px;
+    padding: 20px;
+    background-color: turquoise;
+    margin:  0 auto;
+}
+.form input
+{
+    width: 100%;
+    height: 50px;
+    margin-bottom: 10px;
+    border-radius: 10px;
+    border: none;
+    padding: 10px;
+}
+.form button
+{
+    width: 100%;
+    border: 1px solid teal;
+    height: 50px;
+    border-radius: 10px;
+    background-color: teal;
+    color: #fff;
+    font-size: 25px;
+    cursor: pointer;
+}
+.form button:hover
+{
+border: 1px solid teal;
+color: teal;
+background-color: #fff;
+transition: 300ms;
+}
+h1
+{
+    margin-bottom: 50px;
+    text-align: center;
+}
+body
+{
+background-color:#999;
+}
+.admintop
+{
+    margin-top: 50px;
+}
+.service
+{
+    margin: 0 auto;
+}
+.service h2
+{
+    font-family: var(--font-family);
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 146%;
+    text-align: center;
+    color: var(--dark);
+}
+.service p{
+    font-family: var(--font-family);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 158%;
+    text-align: center;
+}
+.service__wrapper
+{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 50px;
+}
+.service__card 
+{
+display: flex;
+align-items: center;
+gap: 10px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+.service__card img
+{
+    width: 50px;
 }
-
-.App-link {
-  color: #61dafb;
+.wrapper
+{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 50px;
+    margin-top: 80px;
 }
+.grid
+{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: 10px;
+}
+.card
+{
+    background-color: tomato;
+    font-size: 15px;
+    width: 200px;
+}
+.uptForm
+{
+    display: none;
+}
+.showUptForm
+{
+    display: block;
+}
+.aboutUs
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 50px;
+    margin-top: 100px;
+}
+.aboutUs img
+{
+    width: 500px;
+}
+.aboutNumber
+{
+    display: grid;
+    grid-template-columns: repeat(5,1fr);
+    gap: 50px;
+    margin-top: 50px;
+}
+.aboutCard div
+{
+    display: flex;
+    align-items: center;
+    gap: 10px;
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+}
+.allservicecard__wrapper
+{
+display: grid;
+grid-template-columns: repeat(3,1fr);
+gap: 50px;
+}
+.projects
+{
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 50px;
+}
+.projects img
+{
+    width: 100%;
+}
+.video
+{
+    height: 570px;
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+}
+.fero
+{
+    margin-top: 70px;
 }
